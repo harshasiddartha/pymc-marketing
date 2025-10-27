@@ -112,7 +112,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -139,7 +138,6 @@ dmypy.json
 .pyre/
 
 .DS_Store
-.vscode
 
 # PyCharm .idea files
 .idea/
@@ -147,3 +145,5 @@ dmypy.json
 # Gallery images
 docs/source/gallery/images/
 docs/gettext/
+config.bat
+node_modules

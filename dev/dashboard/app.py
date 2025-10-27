@@ -33,6 +33,8 @@ from scipy import stats
 
 from pymc_marketing.mmm.builders.yaml import build_mmm_from_yaml
 
+import utils.transport
+import utils.session
 # ============================================================================
 # Model Loading
 # ============================================================================
