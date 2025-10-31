@@ -29,6 +29,8 @@ try:
     import matplotlib.pyplot as plt
     from matplotlib import image
 
+import utils.transport
+import utils.session
     MATPLOTLIB_AVAILABLE = True
 except ImportError:
     logger.warning("Matplotlib not available. Using fallback for gallery generation.")
